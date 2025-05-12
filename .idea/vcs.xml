@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DSA" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/class_programs" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/class_programs/MOCKUP" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/class_programs/MOCKUP/python_class_program" vcs="Git" />
